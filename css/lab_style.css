@@ -1,0 +1,44 @@
+/* Lab page */
+.lab { display:grid;grid-template-columns:1fr 1.25fr;background:var(--deep);color:white;border:0;padding:48px;border-radius:6px;gap:70px;margin:5px 0 55px }
+.lab .eyebrow, .lab-tag { color:#b9d7e5 }
+.lab-copy p:not(.eyebrow) { line-height:1.6;color:#dce9ee;font-size:17px;margin:20px 0 24px;max-width:430px }
+.light { color:var(--deep);background:#f2f6f6 }
+.light:hover { background:#d0e3e7 }
+.lab-list>div { border-bottom:1px solid #547386;padding:16px 0 }
+.lab-list>div:first-child { padding-top:0 }
+.lab-list>div:last-child { border:0;padding-bottom:0 }
+.lab-tag { text-transform:uppercase;font-size:11px;font-weight:bold;letter-spacing:1.5px }
+.lab-list h3 { font-family:Georgia,serif;font-size:25px;font-weight:400;margin:5px 0 }
+.lab-list p { font-size:15px;line-height:1.5;color:#dce9ee;margin:0 }
+@media(max-width:1050px) {
+  .lab { gap:35px }
+}
+@media(max-width:760px) {
+  .lab { grid-template-columns:1fr;gap:25px }
+  .lab { padding:30px 24px }
+}
+.inner-page .lab { margin-bottom:24px }
+.lab-heading { padding-bottom:30px }
+.lab-heading>p { font-size:18px;color:var(--muted);line-height:1.6;margin:18px 0 0;max-width:730px }
+.repo-section { padding:28px 0 46px;border-top:1px solid var(--line) }
+.repo-section h2 { font-size:clamp(32px,3.4vw,46px);margin:0 0 24px }
+.repo-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;grid-auto-rows:1fr }
+.repo-card { min-width:0;background:white;border:1px solid var(--line);border-top:3px solid #8aaebb;border-radius:5px;padding:29px;display:flex;flex-direction:column;align-items:start }
+.repo-card:nth-child(2n) { border-top-color:var(--blue) }
+.repo-card h3 { font:400 clamp(24px,2.7vw,33px)/1.12 Georgia,serif;letter-spacing:-.7px;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere }
+.repo-card>p { color:var(--muted);font-size:16px;line-height:1.6;margin:0 0 17px }
+.repo-projects { color:var(--ink);padding-left:20px;margin:0 0 20px;font-size:16px;line-height:1.6 }
+.repo-projects li::marker { color:#719bab }
+.repo-card .repo-tech { font-size:14px;line-height:1.5;color:var(--blue);margin-top:auto;padding-top:15px;border-top:1px solid var(--line);width:100%;margin-bottom:20px }
+.repo-link { display:inline-flex;gap:8px;align-items:center;background:var(--deep);color:white;border-radius:4px;font-size:14px;font-weight:700;padding:12px 15px;margin-top:0 }
+.repo-link:hover { background:#32617d }
+.repo-link .platform-icon { width:18px;height:18px;flex-basis:18px }
+.applied-lab { margin-top:0 }
+@media(max-width:760px) {
+  .repo-grid { grid-template-columns:1fr;grid-auto-rows:auto }
+  .repo-card { padding:22px }
+  .lab-heading>p { font-size:16px }
+}
+
+/* Preserve the original mobile section spacing. */
+@media(max-width:760px) { .lab.section { padding-top:35px; } }

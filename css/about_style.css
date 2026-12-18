@@ -1,0 +1,14 @@
+/* About page */
+.about { display:grid;grid-template-columns:1fr 1.1fr;gap:50px;padding-bottom:65px }
+.about p { color:var(--muted);font-size:17px;line-height:1.6 }
+.about .eyebrow { font-size:12px;line-height:1.2;color:var(--blue) }
+.about .about-lead { color:var(--ink);font-size:24px;font-family:Georgia,serif;line-height:1.4 }
+@media(max-width:760px) {
+  .about { grid-template-columns:1fr;gap:25px }
+  .about { padding-bottom:45px }
+}
+.page-section.about { padding-top:22px;gap:50px }
+.page-section.about h2 { font:400 clamp(36px,4vw,60px)/1.05 Georgia,serif;letter-spacing:-.055em;margin:0 }
+@media(max-width:760px) {
+  .page-section.about { gap:25px;padding-top:12px }
+}

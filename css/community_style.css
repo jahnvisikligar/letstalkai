@@ -1,0 +1,35 @@
+/* Community page */
+.community>div:first-child { max-width:680px }
+.community>div:first-child>p:last-child { color:var(--muted);line-height:1.6;margin:15px 0 26px }
+.channel-links { display:grid;grid-template-columns:repeat(3,1fr);gap:15px }
+.channel-links a { border:1px solid #b9cbd3;padding:22px;border-radius:4px;display:flex;flex-direction:column;gap:7px;background:white }
+.channel-links a:hover { background:var(--pale) }
+.channel-links b { font-size:20px;color:var(--deep) }
+.channel-links span { color:var(--muted);font-size:15px }
+.support { margin-top:26px;background:var(--pale);padding:27px;display:flex;justify-content:space-between;align-items:center;gap:22px;border-radius:4px }
+.support h3 { font:400 27px Georgia,serif;margin:0 0 8px }
+.support p { margin:0;color:var(--muted);font-size:15px }
+.support-links { display:flex;gap:14px;flex-wrap:wrap }
+.support-links a { font-size:14px;font-weight:700;color:var(--blue);border-bottom:1px solid #9db3bd;padding-bottom:3px }
+.support-links a:hover { color:#4385a3 }
+@media(max-width:760px) {
+  .channel-links { grid-template-columns:1fr }
+  .support { align-items:start;flex-direction:column }
+}
+.page-section.community>div:first-child { max-width:760px }
+.page-section.community h2 { font:400 clamp(25px,3.3vw,42px)/1.15 Georgia,serif;letter-spacing:-.035em;margin:18px 0 12px }
+.community .support-links { display:flex;align-items:center;gap:10px;flex-wrap:wrap }
+.community .support-links .support-button { display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:14px;line-height:1.2;font-weight:700;color:var(--deep);border:1px solid #a7bec7;background:#f7fafb;border-radius:5px;padding:11px 13px;text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s }
+.community .support-links .support-button:hover { background:#d7e7ed;border-color:#7296a6;color:var(--deep) }
+.channel-title { display:flex;align-items:center;gap:10px;color:var(--deep) }
+.channel-title .platform-icon { width:24px;height:24px;flex-basis:24px }
+.channel-links a { gap:10px }
+.channel-links a>span { padding-left:34px }
+@media(max-width:1000px) {
+  .support { align-items:start }
+}
+@media(max-width:760px) {
+  .community .support-links { width:100%;gap:8px }
+  .community .support-links .support-button { padding:10px 12px }
+  .channel-links a>span { padding-left:34px }
+}

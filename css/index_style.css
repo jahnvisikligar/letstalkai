@@ -1,0 +1,39 @@
+/* Homepage */
+.hero { display:grid;grid-template-columns:1fr 1.04fr;min-height:500px;gap:48px;align-items:center;padding:62px 0 58px }
+.hero-copy { padding-top:4px }
+.intro { font-size:20px;line-height:1.65;max-width:500px;color:var(--muted);margin-bottom:28px }
+.hero-actions { display:flex;gap:23px;align-items:center;flex-wrap:wrap }
+.byline { font-size:14px;color:var(--muted);margin:28px 0 0 }
+.hero-art { height:440px;position:relative;border-radius:5px;overflow:hidden;background:#dbe7ec }
+.hero-art img, .hero-fallback { position:absolute;inset:0;width:100%;height:100%;object-fit:cover }
+.hero-fallback { background:radial-gradient(ellipse at 55% 40%,#f5f6f5 0%,#b9cfdb 42%,#477e99 100%) }
+.image-label { position:absolute;bottom:22px;left:24px;color:#142f42;background:#f8f7f3dd;padding:9px 13px;font-size:12px;border-radius:3px }
+@media(max-width:1050px) {
+  .hero { gap:30px }
+  .hero-art { height:390px }
+}
+@media(max-width:760px) {
+  .hero { grid-template-columns:1fr;padding:36px 0;gap:28px }
+  .hero-art { height:300px }
+  .intro { font-size:18px }
+  .hero-actions { gap:15px }
+}
+.hero h1 { font-size:clamp(53px,5.55vw,89px) }
+.hero h1 em { display:inline-block }
+@media(max-width:760px) {
+  .hero h1 { font-size:clamp(48px,10vw,72px) }
+}
+.home-explore .section-head { margin-bottom:24px }
+.home-destinations { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px }
+.destination { display:flex;flex-direction:column;align-items:start;background:#fff;border:1px solid var(--line);border-top:3px solid #8aaebb;border-radius:5px;padding:25px;scroll-margin-top:25px }
+.destination:nth-child(2n) { border-top-color:var(--blue) }
+.destination h3 { font:400 29px/1.15 Georgia,serif;letter-spacing:-.7px;margin:0 0 13px }
+.destination h3 a:hover { color:var(--blue) }
+.destination p { color:var(--muted);font-size:16px;line-height:1.6;flex:1 }
+@media(max-width:1100px) {
+  .home-destinations { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:760px) {
+  .home-destinations { grid-template-columns:1fr }
+  .destination { padding:22px }
+}
