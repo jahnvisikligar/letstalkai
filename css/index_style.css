@@ -6,6 +6,7 @@
 .byline { font-size:14px;color:var(--muted);margin:28px 0 0 }
 .hero-art { height:440px;position:relative;border-radius:5px;overflow:hidden;background:#dbe7ec }
 .hero-art img, .hero-fallback { position:absolute;inset:0;width:100%;height:100%;object-fit:cover }
+.hero-art video { position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#dbe7ec;display:block }
 .hero-fallback { background:radial-gradient(ellipse at 55% 40%,#f5f6f5 0%,#b9cfdb 42%,#477e99 100%) }
 .image-label { position:absolute;bottom:22px;left:24px;color:#142f42;background:#f8f7f3dd;padding:9px 13px;font-size:12px;border-radius:3px }
 @media(max-width:1050px) {
